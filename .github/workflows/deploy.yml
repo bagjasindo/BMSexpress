@@ -54,12 +54,12 @@ jobs:
               path = urllib.parse.unquote(urllib.parse.urlsplit(ref).path).lstrip("./")
               if path and not (root / path).is_file():
                   raise SystemExit(f"Referensi file lokal rusak: {ref}")
-          scripts = re.findall(r"<script\\b[^>]*>(.*?)</script>", source, re.I | re.S)
+          scripts = re.findall(r"<script\b[^>]*>(.*?)</script>", source, re.I | re.S)
           if len(scripts) != 1:
               raise SystemExit(f"Jumlah blok script utama tidak sesuai: {len(scripts)}")
           pathlib.Path("/tmp/bms-express-inline.js").write_text(scripts[0], encoding="utf-8")
-          tracked = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\\0")
-          junk = re.compile(r"(^|/)(\\.DS_Store|Thumbs\\.db|desktop\\.ini)$|(~$|\\.(bak|tmp|swp|log)$)", re.I)
+          tracked = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0")
+          junk = re.compile(r"(^|/)(\.DS_Store|Thumbs\.db|desktop\.ini)$|(~$|\.(bak|tmp|swp|log)$)", re.I)
           bad = [p for p in tracked if p and junk.search(p)]
           if bad:
               raise SystemExit("File sementara terdeteksi: " + ", ".join(bad))
