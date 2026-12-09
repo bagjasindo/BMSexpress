@@ -66,7 +66,7 @@ window.invoiceTx=async id=>{
  '.inv-meta{text-align:right}.inv-meta h1{font-size:28px;margin:4px 0 10px;letter-spacing:1px}.inv-meta div{margin:4px 0;font-size:11px}'+
  '.inv-bill{margin:10px 0 14px;font-size:11px}.inv-bill strong{display:block;margin-bottom:7px}.inv-bill .name{font-weight:700;margin-bottom:5px}'+
  '.inv-table{width:100%;border-collapse:collapse;table-layout:auto}.inv-table th{background:#2f86bd;color:#fff;padding:7px 5px;font-size:9px;white-space:nowrap;text-align:left}.inv-table td{padding:7px 5px;border-bottom:1px solid #ddd;font-size:9px;vertical-align:top}.inv-table tbody tr:nth-child(even){background:#f7f7f7}.inv-table .num{text-align:right;white-space:nowrap;font-weight:700}'+
- '.inv-total{display:flex;justify-content:flex-end;gap:45px;font-weight:700;font-size:16px;padding:16px 8px 18px;border-bottom:1px solid #aaa}.inv-foot{display:grid;grid-template-columns:1fr 260px;gap:30px;margin-top:18px;font-size:11px}.inv-sign{text-align:left}.inv-sign h3{margin:0 0 10px;font-size:12px}.inv-sign-space{height:62px;border-bottom:1px solid #777;margin-bottom:8px}.inv-pagefoot{display:flex;justify-content:space-between;margin-top:25px;font-size:8px;color:#555}'+
+ '.inv-total{display:flex;justify-content:flex-end;gap:45px;font-weight:700;font-size:16px;padding:16px 8px 18px;border-bottom:1px solid #aaa}.inv-foot{display:grid;grid-template-columns:1fr 260px;gap:30px;margin-top:18px;font-size:11px}.inv-pay h3,.inv-sign h3{margin:0 0 10px;font-size:12px}.inv-pay div{margin:8px 0}.inv-sign{text-align:left}.inv-sign-space{height:62px;border-bottom:1px solid #777;margin-bottom:8px}.inv-pagefoot{display:flex;justify-content:space-between;margin-top:25px;font-size:8px;color:#555}'+
  '@media print{#printArea{display:block!important}.inv-top,.inv-bill,.inv-total,.inv-foot,.inv-table tr{break-inside:avoid;page-break-inside:avoid}}'+
  '</style>'+
  '<div class="inv-top"><div class="inv-brand"><img src="./Logo%20BMSExp.png?v=13" alt="Logo BMS Express"><div><h2>BMS EXPRESS</h2><div>JASA EKSPEDISI</div></div></div>'+
@@ -74,7 +74,7 @@ window.invoiceTx=async id=>{
  '<div class="inv-bill"><strong>Tagihan Kepada:</strong><div class="name">'+customer+'</div></div>'+
  '<table class="inv-table"><thead><tr><th>No</th><th>Tanggal SJ</th><th>Surat Jalan</th><th>Sopir</th><th>No. Polisi</th><th>Muatan</th><th>Berat</th><th>Area Terakhir</th><th>Tarif PKS</th><th>Tarif INV</th><th>Total</th></tr></thead><tbody>'+row+'</tbody></table>'+
  '<div class="inv-total"><span>TOTAL INVOICE</span><span>'+money(x.total)+'</span></div>'+
- '<div class="inv-foot"><div></div><div class="inv-sign"><h3>Hormat Kami,</h3><div class="inv-sign-space"></div><strong>BMS EXPRESS</strong></div></div>'+
+ '<div class="inv-foot"><div class="inv-pay"><h3>PEMBAYARAN</h3><div>No. Rekening: <strong>4181677788</strong></div><div>a.n. PT Bagajasindo Mandiri Sindangkasih</div></div><div class="inv-sign"><h3>Hormat Kami,</h3><div class="inv-sign-space"></div><strong>BMS EXPRESS</strong></div></div>'+
  '<div class="inv-pagefoot"><span>BMS Express Invoice System</span><span>'+esc(x.invNo)+'</span></div>';
  $('printArea').classList.remove('hide');window.print();$('printArea').classList.add('hide');
 };window.deleteTx=async id=>{if(!confirm('Hapus transaksi ini?'))return;state.transactions=state.transactions.filter(x=>x.id!==id);await saveDB();render();toast('Transaksi dihapus')};
