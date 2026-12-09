@@ -10,9 +10,9 @@
   "theme_color": "#102a43",
   "icons": [
     {
-      "src": "./assets/bms-express-pwa.svg?v=7",
+      "src": "./assets/bms_express_logo.jpg?v=8",
       "sizes": "any",
-      "type": "image/svg+xml",
+      "type": "image/jpeg",
       "purpose": "any"
     }
   ]
