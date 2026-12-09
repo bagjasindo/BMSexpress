@@ -1,0 +1,12 @@
+# Temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp
+*.log
+*~
+
+# Local build output
+/dist/
