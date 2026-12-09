@@ -1,4 +1,4 @@
-const CACHE='bms-express-offline-v30';
+const CACHE='bms-express-offline-v31';
 const CORE=['./','./index.html','./manifest.webmanifest','./Logo%20BMSExp.png','./TTG%20gunawan.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('expedisi-bru-offline-')||k.startsWith('bms-express-offline-'))&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
