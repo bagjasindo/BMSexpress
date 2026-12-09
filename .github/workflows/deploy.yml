@@ -40,8 +40,7 @@ jobs:
                   self.stack, self.errors = [], []
               def handle_starttag(self, tag, attrs):
                   attrs = dict(attrs)
-                  if "id" in attrs:
-                      self.ids.append(attrs["id"])
+                  if "id" in attrs: self.ids.append(attrs["id"])
                   for key in ("src","href"):
                       if attrs.get(key): self.refs.append(attrs[key])
                   for key,value in attrs.items():
@@ -70,20 +69,20 @@ jobs:
               path=urllib.parse.unquote(urllib.parse.urlsplit(ref).path).lstrip("./")
               if path and not (root/path).is_file():
                   raise SystemExit(f"Referensi file lokal tidak ditemukan: {ref}")
-          scripts=re.findall(r"<script\\b[^>]*>(.*?)</script>",source,re.I|re.S)
+          scripts=re.findall(r"<script\b[^>]*>(.*?)</script>",source,re.I|re.S)
           if len(scripts)!=1: raise SystemExit(f"Jumlah blok script utama tidak sesuai: {len(scripts)}")
           js=scripts[0]
           pathlib.Path("/tmp/bms-express-inline.js").write_text(js,encoding="utf-8")
-          js_ids=set(re.findall(r"\\$\\(['\\\"]([^'\\\"]+)['\\\"]\\)",js))
+          js_ids=set(re.findall(r"\$\(['\"]([^'\"]+)['\"]\)",js))
           missing=sorted(js_ids-set(parser.ids))
           if missing: raise SystemExit("Elemen HTML dipanggil JavaScript tetapi tidak ada: "+", ".join(missing))
-          declared=set(re.findall(r"(?:window\\.)?([A-Za-z_$][\\w$]*)\\s*=\\s*(?:async\\s*)?(?:function|(?:\\([^)]*\\)|[A-Za-z_$][\\w$]*)\\s*=>)",js))
+          declared=set(re.findall(r"(?:window\.)?([A-Za-z_$][\w$]*)\s*=\s*(?:async\s*)?(?:function|(?:\([^)]*\)|[A-Za-z_$][\w$]*)\s*=>)",js))
           for handler in parser.inline_handlers:
-              match=re.match(r"\\s*([A-Za-z_$][\\w$]*)\\s*\\(",handler)
+              match=re.match(r"\s*([A-Za-z_$][\w$]*)\s*\(",handler)
               if match and match.group(1) not in declared:
                   raise SystemExit("Fungsi event HTML tidak ditemukan: "+match.group(1))
-          tracked=subprocess.check_output(["git","ls-files","-z"]).decode().split("\\0")
-          junk=re.compile(r"(^|/)(\\.DS_Store|Thumbs\\.db|desktop\\.ini)$|(~$|\\.(bak|tmp|swp|log)$)",re.I)
+          tracked=subprocess.check_output(["git","ls-files","-z"]).decode().split("\0")
+          junk=re.compile(r"(^|/)(\.DS_Store|Thumbs\.db|desktop\.ini)$|(~$|\.(bak|tmp|swp|log)$)",re.I)
           bad=[p for p in tracked if p and junk.search(p)]
           if bad: raise SystemExit("File sementara terdeteksi: "+", ".join(bad))
           seen={}
