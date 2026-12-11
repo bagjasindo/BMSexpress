@@ -16,6 +16,52 @@
 @media(max-width:360px){header img{width:72px!important;height:42px!important}.status{font-size:9px}.metric strong{font-size:16px}.masterline{grid-template-columns:minmax(0,1fr) 76px auto}.masterline .btn{font-size:11px;padding:7px}}
 
 .confirm-overlay{position:fixed;inset:0;background:#102a43aa;display:flex;align-items:center;justify-content:center;padding:16px;z-index:1100}.confirm-dialog{width:min(100%,420px);background:#fff;border-radius:14px;padding:20px;box-shadow:0 18px 55px #0004}.confirm-dialog h3{margin:0 0 8px;color:#102a43}.confirm-dialog p{white-space:pre-line}.confirm-dialog input{width:100%;padding:12px;border:1px solid #b9c7d6;border-radius:9px;font:inherit;font-size:16px}.confirm-actions{display:flex;gap:8px;margin-top:16px}.confirm-actions .btn{flex:1}
+/* Master workspace — visual language aligned with BMS Mitra Mobile */
+#masters{color:#e8f2fa}
+#masters .master-intro{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 24px;margin:0 0 16px;border:1px solid #254457;border-radius:17px;background:linear-gradient(120deg,#0d2030,#17394c);color:#e8f2fa}
+#masters .master-eyebrow{font-size:10px;letter-spacing:.16em;font-weight:800;color:#62dce8}
+#masters .master-intro h2{font-size:23px;margin:5px 0;color:#f1f8fc}
+#masters .master-intro p{margin:0;color:#a8c2d0;font-size:13px}
+#masters .master-shield{white-space:nowrap;border:1px solid #397185;border-radius:30px;padding:7px 12px;color:#76e5ed;font-size:11px;font-weight:800;letter-spacing:.06em}
+#masters .master-card{background:#102737;border:1px solid #254457;border-radius:16px;padding:20px;margin-bottom:15px;color:#e8f2fa;box-shadow:0 8px 24px #08131e12}
+#masters .master-card-head{display:flex;align-items:center;gap:13px;margin-bottom:17px}
+#masters .master-icon{width:42px;height:42px;display:grid;place-items:center;flex:none;border-radius:12px;background:#173f50;color:#69e3eb;font-size:13px;font-weight:900;letter-spacing:.04em;border:1px solid #2d6474}
+#masters .master-card-head h3{margin:0 0 3px;color:#f1f8fc;font-size:16px}
+#masters .master-card-head p{margin:0;color:#9bb4c4;font-size:12px}
+#masters .master-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end;padding:15px;border:1px solid #254457;border-radius:12px;background:#0c202d;margin:0 0 17px}
+#masters #areaMasterForm{grid-template-columns:minmax(0,1fr) minmax(160px,.45fr) auto}
+#masters .master-field{display:grid;gap:6px;min-width:0;color:#bad3e0;font-size:12px;font-weight:700}
+#masters .master-field input{width:100%;min-width:0;min-height:42px;padding:10px 12px;border-radius:9px;border:1px solid #315163;background:#071924;color:#f0f8fc;font:inherit;outline:none}
+#masters .master-field input::placeholder{color:#6f8d9c}
+#masters .master-field input:focus{border-color:#27bfd1;box-shadow:0 0 0 3px #16b8d226}
+#masters .master-form-actions{display:flex;gap:8px;align-items:center}
+#masters .master-form-actions .btn{min-height:42px;white-space:nowrap;border-radius:9px;background:#16b8d2;color:#04131c;padding:10px 15px}
+#masters .master-form-actions .btn.alt{background:#294554;color:#e1edf3;border:1px solid #416174}
+#masters .master-list-head{display:flex;justify-content:space-between;align-items:center;margin:0 1px 8px;color:#9bb9c8;font-size:10px;font-weight:800;letter-spacing:.12em}
+#masters .master-count{padding:4px 9px;border-radius:30px;background:#17394c;color:#75e3ec;font-size:11px;letter-spacing:0}
+#masters .master-list{display:grid;gap:7px}
+#masters .masterline{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;margin:0;padding:11px 12px;border-radius:11px;border:1px solid #254457;background:#0d2230;color:#e8f2fa}
+#masters .masterline:nth-child(even){background:#112b3b}
+#masters .masterline>span{min-width:0;display:grid;gap:4px}
+#masters .masterline b{font-size:13px;color:#f1f8fc;overflow-wrap:anywhere}
+#masters .masterline small.hint{font-size:11px;color:#8fb0bf}
+#masters .masterline .btn{min-width:68px;min-height:35px;padding:7px 11px;border-radius:8px;font-size:11px}
+#masters .masterline .btn.alt{background:#1c485a;color:#aeeaf0;border:1px solid #326477}
+#masters .masterline .btn.red{background:#472b32;color:#ffb8b1;border:1px solid #74414a}
+#masters .master-list>.hint{padding:14px;margin:0;border:1px dashed #315163;border-radius:10px;color:#8faab8;text-align:center}
+@media(max-width:700px){
+ #masters .master-intro{padding:17px;align-items:flex-start}
+ #masters .master-intro h2{font-size:20px}
+ #masters .master-shield{font-size:9px;padding:6px 8px}
+ #masters .master-card{padding:14px}
+ #masters .master-form,#masters #areaMasterForm{grid-template-columns:minmax(0,1fr);padding:12px}
+ #masters .master-form-actions{display:grid;grid-template-columns:1fr 1fr}
+ #masters .master-form-actions .btn{width:100%;min-height:43px}
+ #masters .masterline{grid-template-columns:minmax(0,1fr) auto auto;gap:6px;padding:9px}
+ #masters .masterline .btn{min-width:58px;padding:7px 8px}
+}
+@media(max-width:380px){#masters .master-shield{display:none}#masters .masterline{grid-template-columns:minmax(0,1fr) auto auto}#masters .masterline .btn{min-width:52px;font-size:10px}}
+
 </style></head><body>
 <header><div style="display:flex;align-items:center;gap:12px"><img src="./Logo%20BMSExp.png" alt="Logo BMS Express" style="width:150px;height:58px;border-radius:0;object-fit:contain;background:transparent;padding:0"><div><h1>BMS EXPRESS</h1><p>Administrasi Surat Jalan & Tagihan — Online</p></div></div><div class="status" id="net">Memeriksa koneksi…</div></header>
 <main class="wrap"><nav class="tabs noprint"><button class="tab active" data-tab="home">Ringkasan</button><button class="tab" data-tab="entry">Input Surat Jalan</button><button class="tab" data-tab="records">Data Tagihan</button><button class="tab" data-tab="masters">Master Data</button><button class="tab" data-tab="backup">Backup & Pulihkan</button><button class="tab" data-tab="reports">Laporan</button></nav>
@@ -126,51 +172,6 @@ window.invoiceTx=async id=>{let x=state.transactions.find(t=>t.id===id);if(!x)re
 async function printInvoice(ids){let rows=ids.map(id=>state.transactions.find(t=>t.id===id)).filter(Boolean);if(!rows.length)return;let x=rows[0],invDate=dateFmt(x.invDate),customer=esc(x.customer||'-'),sum=rows.reduce((n,t)=>n+Number(t.total||0),0);let tableRows=rows.map((t,i)=>'<tr><td>'+(i+1)+'</td><td>'+dateFmt(t.date)+'</td><td>'+esc(t.sj||'-')+'</td><td>'+esc(t.driver||'-')+'</td><td>'+esc(t.vehicle||'-')+'</td><td>'+esc(t.cargo||'-')+'</td><td>'+fmt(t.tons)+' ton / '+fmt(t.actualKg||t.billableKg)+' kg</td><td>'+esc(t.area||'-')+'</td><td>'+money(t.baseRate||t.rate)+'/kg</td><td>'+money(t.rate)+'/kg</td><td class="num">'+money(t.total)+'</td></tr>').join('');
  $('printArea').querySelector('h2').textContent='';$('printDate').textContent='';
  $('printTable').innerHTML='<style>@page{size:A4 landscape;margin:10mm}*{box-sizing:border-box}#printArea{font-family:Arial,sans-serif;color:#222;font-size:10px}.inv-top{display:grid;grid-template-columns:1fr 1fr;align-items:start;border-bottom:1px solid #aaa;padding-bottom:12px;margin-bottom:14px;min-height:92px}.inv-brand{display:flex;gap:12px;align-items:flex-start}.inv-brand img{width:78px;height:78px;object-fit:contain}.inv-brand h2{font-size:18px;margin:8px 0 5px;color:#172b4d}.inv-brand div{font-size:10px;line-height:1.5}.inv-brand .inv-company-address{font-size:9px;line-height:1.35;margin-top:4px;color:#444}.inv-meta{text-align:right}.inv-meta h1{font-size:28px;margin:4px 0 10px;letter-spacing:1px}.inv-meta div{margin:4px 0;font-size:11px}.inv-bill{margin:10px 0 14px;font-size:11px}.inv-bill strong{display:block;margin-bottom:7px}.inv-bill .name{font-weight:700;margin-bottom:5px}.inv-table{width:100%;border-collapse:collapse;table-layout:auto;border:1px solid #1d5e88}.inv-table thead{display:table-header-group}.inv-table thead th{background:#174f78!important;background-color:#174f78!important;color:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:8px 5px;font-size:9px;font-weight:800;white-space:nowrap;text-align:left;border:1px solid #fff}.inv-table tbody td{padding:7px 5px;border-bottom:1px solid #cbd5df;font-size:9px;vertical-align:top;color:#172b4d}.inv-table tbody tr:nth-child(even){background:#e8f1f8!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.inv-table tbody tr:nth-child(odd){background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.inv-table .num{text-align:right;white-space:nowrap;font-weight:700}.inv-total{display:flex;justify-content:flex-end;gap:45px;font-weight:700;font-size:16px;padding:16px 8px 18px;border-bottom:1px solid #aaa;break-inside:avoid;page-break-inside:avoid}.inv-foot{display:grid;grid-template-columns:1fr 260px;gap:30px;margin-top:18px;font-size:11px;break-inside:avoid;page-break-inside:avoid}.inv-pay h3,.inv-sign h3{margin:0 0 10px;font-size:12px}.inv-pay div{margin:8px 0}.inv-sign{text-align:left}.inv-sign-space{height:76px;border-bottom:1px solid #777;margin-bottom:8px;display:flex;align-items:center;justify-content:center;padding:0 4px}.inv-signature-svg{display:block;width:100%;max-width:245px;height:70px;overflow:visible}.inv-signature-svg path{fill:none;stroke:#174f78;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}.inv-sign-space{overflow:hidden}.inv-pagefoot{display:flex;justify-content:space-between;margin-top:25px;font-size:8px;color:#555}@media print{#printArea{display:block!important}.inv-table tr{break-inside:avoid;page-break-inside:avoid}}
-/* Master workspace — visual language aligned with BMS Mitra Mobile */
-#masters{color:#e8f2fa}
-#masters .master-intro{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 24px;margin:0 0 16px;border:1px solid #254457;border-radius:17px;background:linear-gradient(120deg,#0d2030,#17394c);color:#e8f2fa}
-#masters .master-eyebrow{font-size:10px;letter-spacing:.16em;font-weight:800;color:#62dce8}
-#masters .master-intro h2{font-size:23px;margin:5px 0;color:#f1f8fc}
-#masters .master-intro p{margin:0;color:#a8c2d0;font-size:13px}
-#masters .master-shield{white-space:nowrap;border:1px solid #397185;border-radius:30px;padding:7px 12px;color:#76e5ed;font-size:11px;font-weight:800;letter-spacing:.06em}
-#masters .master-card{background:#102737;border:1px solid #254457;border-radius:16px;padding:20px;margin-bottom:15px;color:#e8f2fa;box-shadow:0 8px 24px #08131e12}
-#masters .master-card-head{display:flex;align-items:center;gap:13px;margin-bottom:17px}
-#masters .master-icon{width:42px;height:42px;display:grid;place-items:center;flex:none;border-radius:12px;background:#173f50;color:#69e3eb;font-size:13px;font-weight:900;letter-spacing:.04em;border:1px solid #2d6474}
-#masters .master-card-head h3{margin:0 0 3px;color:#f1f8fc;font-size:16px}
-#masters .master-card-head p{margin:0;color:#9bb4c4;font-size:12px}
-#masters .master-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end;padding:15px;border:1px solid #254457;border-radius:12px;background:#0c202d;margin:0 0 17px}
-#masters #areaMasterForm{grid-template-columns:minmax(0,1fr) minmax(160px,.45fr) auto}
-#masters .master-field{display:grid;gap:6px;min-width:0;color:#bad3e0;font-size:12px;font-weight:700}
-#masters .master-field input{width:100%;min-width:0;min-height:42px;padding:10px 12px;border-radius:9px;border:1px solid #315163;background:#071924;color:#f0f8fc;font:inherit;outline:none}
-#masters .master-field input::placeholder{color:#6f8d9c}
-#masters .master-field input:focus{border-color:#27bfd1;box-shadow:0 0 0 3px #16b8d226}
-#masters .master-form-actions{display:flex;gap:8px;align-items:center}
-#masters .master-form-actions .btn{min-height:42px;white-space:nowrap;border-radius:9px;background:#16b8d2;color:#04131c;padding:10px 15px}
-#masters .master-form-actions .btn.alt{background:#294554;color:#e1edf3;border:1px solid #416174}
-#masters .master-list-head{display:flex;justify-content:space-between;align-items:center;margin:0 1px 8px;color:#9bb9c8;font-size:10px;font-weight:800;letter-spacing:.12em}
-#masters .master-count{padding:4px 9px;border-radius:30px;background:#17394c;color:#75e3ec;font-size:11px;letter-spacing:0}
-#masters .master-list{display:grid;gap:7px}
-#masters .masterline{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;margin:0;padding:11px 12px;border-radius:11px;border:1px solid #254457;background:#0d2230;color:#e8f2fa}
-#masters .masterline:nth-child(even){background:#112b3b}
-#masters .masterline>span{min-width:0;display:grid;gap:4px}
-#masters .masterline b{font-size:13px;color:#f1f8fc;overflow-wrap:anywhere}
-#masters .masterline small.hint{font-size:11px;color:#8fb0bf}
-#masters .masterline .btn{min-width:68px;min-height:35px;padding:7px 11px;border-radius:8px;font-size:11px}
-#masters .masterline .btn.alt{background:#1c485a;color:#aeeaf0;border:1px solid #326477}
-#masters .masterline .btn.red{background:#472b32;color:#ffb8b1;border:1px solid #74414a}
-#masters .master-list>.hint{padding:14px;margin:0;border:1px dashed #315163;border-radius:10px;color:#8faab8;text-align:center}
-@media(max-width:700px){
- #masters .master-intro{padding:17px;align-items:flex-start}
- #masters .master-intro h2{font-size:20px}
- #masters .master-shield{font-size:9px;padding:6px 8px}
- #masters .master-card{padding:14px}
- #masters .master-form,#masters #areaMasterForm{grid-template-columns:minmax(0,1fr);padding:12px}
- #masters .master-form-actions{display:grid;grid-template-columns:1fr 1fr}
- #masters .master-form-actions .btn{width:100%;min-height:43px}
- #masters .masterline{grid-template-columns:minmax(0,1fr) auto auto;gap:6px;padding:9px}
- #masters .masterline .btn{min-width:58px;padding:7px 8px}
-}
-@media(max-width:380px){#masters .master-shield{display:none}#masters .masterline{grid-template-columns:minmax(0,1fr) auto auto}#masters .masterline .btn{min-width:52px;font-size:10px}}
 </style><div class="inv-top"><div class="inv-brand"><img src="./Logo%20BMSExp.png?v=16" alt="Logo BMS Express"><div><h2>BMS EXPRESS</h2><div class="inv-company-address">PT Bagajasindo Mandiri Sindangkasih<br>Jl Utama Desa Tajur No 99 Kadusari<br>Kecamatan Cigasong Kab Majalengka</div></div></div><div class="inv-meta"><h1>INVOICE</h1><div>No: '+esc(x.invNo)+'</div><div>Tanggal: '+invDate+'</div></div></div><div class="inv-bill"><strong>Tagihan Kepada:</strong><div class="name">'+customer+'</div></div><table class="inv-table"><thead><tr><th>No</th><th>Tanggal SJ</th><th>Surat Jalan</th><th>Sopir</th><th>No. Polisi</th><th>Muatan</th><th>Berat</th><th>Area Terakhir</th><th>Tarif PKS</th><th>Tarif INV</th><th>Total</th></tr></thead><tbody>'+tableRows+'</tbody></table><div class="inv-total"><span>TOTAL INVOICE ('+rows.length+' SJ)</span><span>'+money(sum)+'</span></div><div class="inv-foot"><div class="inv-pay"><h3>PEMBAYARAN</h3><div>No. Rekening: <strong>4181677788</strong></div><div>a.n. PT Bagajasindo Mandiri Sindangkasih</div></div><div class="inv-sign"><h3>Hormat Kami,</h3><div class="inv-sign-space"></div><strong>Gunawan</strong></div></div><div class="inv-pagefoot"><span>BMS Express Invoice System</span><span>'+esc(x.invNo)+'</span></div>';
  $('printArea').classList.remove('hide');let invLogo=$('printTable').querySelector('.inv-brand img');if(invLogo&&!invLogo.complete)await new Promise(resolve=>{invLogo.onload=resolve;invLogo.onerror=resolve});if(invLogo?.decode)await invLogo.decode().catch(()=>{});await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));window.print();$('printArea').classList.add('hide')};let pendingPayment=null;
 function closePayment(){pendingPayment=null;$('paymentModal').classList.add('hide')}
